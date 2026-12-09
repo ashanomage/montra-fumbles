@@ -45,6 +45,12 @@ There is no wallet connection and no signature. The app reads public data only.
 
 The leaderboard is a Cloudflare Pages Function backed by D1. When a wallet checks in, the server recomputes the fumbles with the same rules as the page, never trusting numbers sent by the browser, and stores the result. It ranks by total left on the table, the biggest multiple after a sell, and the paper hands score. A wallet is recomputed at most every 15 minutes.
 
+## Support
+
+The film is free, has no ads and renders on the device. The boarding pass at the bottom of the site accepts a tip on HyperEVM, Base, Ethereum, Solana or Bitcoin.
+
+![Tip jar](docs/screens/07-tip.jpg)
+
 ## Stack
 
 - React 19 and TypeScript

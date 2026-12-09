@@ -1,0 +1,15 @@
+{
+  // Montra Fumbles: Cloudflare Pages (static site) plus one Pages Function for the
+  // leaderboard, backed by D1. Create the database first, then paste its id below.
+  //   npx wrangler d1 create montra-fumbles
+  "name": "montra-fumbles",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-11-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "montra-fumbles",
+      "database_id": "YOUR_D1_DATABASE_ID"
+    }
+  ]
+}

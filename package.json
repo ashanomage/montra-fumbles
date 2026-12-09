@@ -1,0 +1,29 @@
+{
+  "name": "montra-fumbles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The coins you sold too early on Montra, replayed on their real candles.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "preview": "npx serve dist",
+    "deploy": "npx wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "@mediabunny/aac-encoder": "1.66.5",
+    "mediabunny": "1.66.5",
+    "qrcode-generator": "1.4.4",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.1",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

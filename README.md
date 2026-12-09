@@ -18,7 +18,7 @@ Montra Fumbles takes a public wallet and finds every 2026 Montra coin it sold to
 
 There is no wallet connection and no signature. The app reads public data only.
 
-<p align="center"><img src="docs/screens/preview.gif" width="520" alt="Montra Fumbles film preview"></p>
+<p align="center"><img src="docs/screens/preview.gif" width="480" alt="Montra Fumbles film preview"></p>
 
 <p align="center"><a href="https://github.com/ashanomage/montra-fumbles/releases/download/v1.0.0/montra-fumbles-chameleon-16x9.mp4">Watch the full film, 16:9, 30 seconds, MP4</a></p>
 
